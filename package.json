@@ -1,0 +1,16 @@
+{
+  "name": "employee-leave-system",
+  "version": "1.0.0",
+  "description": "Employee leave management app using Supabase, Node.js, and Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.37.0",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

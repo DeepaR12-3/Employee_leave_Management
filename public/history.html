@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Leave System - My Leave History</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>My Leave History</h1>
+      <button id="logoutButton">Logout</button>
+    </header>
+
+    <main class="card admin-card">
+      <div class="filter-row">
+        <div>
+          <label>From</label>
+          <input type="date" id="filterFrom" />
+        </div>
+        <div>
+          <label>To</label>
+          <input type="date" id="filterTo" />
+        </div>
+        <div class="filter-actions">
+          <button id="historyFilterButton" class="button">Filter</button>
+          <button id="historyClearButton" class="button secondary">
+            Clear
+          </button>
+        </div>
+      </div>
+      <table id="historyTable">
+        <thead>
+          <tr>
+            <th>Leave Type</th>
+            <th>From</th>
+            <th>To</th>
+            <th>Status</th>
+            <th>Reason</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <a class="button secondary" href="/employee.html">Back to Dashboard</a>
+      <div id="historyMessage" class="feedback"></div>
+    </main>
+
+    <script src="/js/auth.js"></script>
+    <script src="/js/history.js"></script>
+  </body>
+</html>

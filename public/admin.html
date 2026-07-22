@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Leave System - Management Hub</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-left">
+        <img
+          src="/images/logo.svg"
+          alt="Employee Leave System Logo"
+          class="topbar-logo"
+        />
+        <h1>Management Hub</h1>
+      </div>
+      <button id="logoutButton">Logout</button>
+    </header>
+
+    <main class="card admin-card">
+      <div class="summary">
+        <div>
+          <h2 id="adminPending">0</h2>
+          <p>Pending</p>
+        </div>
+        <div>
+          <h2 id="adminApproved">0</h2>
+          <p>Approved</p>
+        </div>
+        <div>
+          <h2 id="adminRejected">0</h2>
+          <p>Rejected</p>
+        </div>
+        <div>
+          <h2 id="adminEmployees">0</h2>
+          <p>Available Employees</p>
+        </div>
+      </div>
+      <div class="filter-row">
+        <div>
+          <label>Search</label>
+          <input
+            id="employeeSearch"
+            type="text"
+            placeholder="Name or Employee ID"
+          />
+        </div>
+        <div>
+          <label>Status</label>
+          <select id="statusFilter">
+            <option>All</option>
+            <option>Pending</option>
+            <option>Approved</option>
+            <option>Rejected</option>
+          </select>
+        </div>
+        <div>
+          <label>Leave Type</label>
+          <select id="typeFilter">
+            <option>All</option>
+            <option>Sick</option>
+            <option>Casual</option>
+            <option>Paid</option>
+          </select>
+        </div>
+        <div>
+          <label>From</label>
+          <input id="filterFrom" type="date" />
+        </div>
+        <div>
+          <label>To</label>
+          <input id="filterTo" type="date" />
+        </div>
+        <div class="filter-actions">
+          <button id="adminFilterButton" class="button">Filter</button>
+          <button id="adminClearButton" class="button secondary">Clear</button>
+        </div>
+      </div>
+      <h2>All Leave Requests</h2>
+      <table id="requestTable">
+        <thead>
+          <tr>
+            <th>Employee</th>
+            <th>Type</th>
+            <th>From</th>
+            <th>To</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <div id="adminMessage" class="feedback"></div>
+    </main>
+
+    <script src="/js/auth.js"></script>
+    <script src="/js/admin.js"></script>
+  </body>
+</html>

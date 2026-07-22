@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Leave System - Register</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <main class="card auth-card">
+      <img
+        src="/images/logo.svg"
+        alt="Employee Leave System Logo"
+        class="logo"
+      />
+      <h1>Join the Team</h1>
+      <p class="subtitle">Create your account to get started</p>
+      <form id="registerForm">
+        <div class="input-group">
+          <i class="fas fa-user"></i>
+          <input type="text" name="name" placeholder="Name" required />
+        </div>
+        <div class="input-group">
+          <i class="fas fa-envelope"></i>
+          <input type="email" name="email" placeholder="Email" required />
+        </div>
+        <div class="input-group">
+          <i class="fas fa-id-card"></i>
+          <input
+            type="text"
+            name="employeeId"
+            placeholder="Employee ID"
+            required
+          />
+        </div>
+        <div class="input-group">
+          <i class="fas fa-lock"></i>
+          <input
+            type="password"
+            name="password"
+            placeholder="Password"
+            required
+          />
+        </div>
+        <div class="input-group">
+          <i class="fas fa-user-tag"></i>
+          <select name="role">
+            <option value="employee">Employee</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+        <div class="input-group">
+          <i class="fas fa-key"></i>
+          <input
+            type="text"
+            name="adminCode"
+            placeholder="Admin Code (only for admins)"
+          />
+        </div>
+        <button type="submit"><i class="fas fa-user-plus"></i> Register</button>
+        <p class="message">
+          Already have an account? <a href="/login.html">Login</a>
+        </p>
+        <div id="registerError" class="feedback"></div>
+      </form>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Employee Leave System. All rights reserved.</p>
+    </footer>
+    <script src="/js/auth.js"></script>
+  </body>
+</html>

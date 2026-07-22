@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Leave System - Request Time Off</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-left">
+        <img
+          src="/images/logo.svg"
+          alt="Employee Leave System Logo"
+          class="topbar-logo"
+        />
+        <h1>Apply for Leave</h1>
+      </div>
+      <button id="logoutButton">Logout</button>
+    </header>
+
+    <main class="card form-card">
+      <form id="applyForm">
+        <div class="input-group">
+          <i class="fas fa-calendar-alt"></i>
+          <select name="leaveType" required>
+            <option value="Sick">Sick</option>
+            <option value="Casual">Casual</option>
+            <option value="Paid">Paid</option>
+          </select>
+        </div>
+        <div class="input-group">
+          <i class="fas fa-calendar-day"></i>
+          <input type="date" name="fromDate" required />
+        </div>
+        <div class="input-group">
+          <i class="fas fa-calendar-day"></i>
+          <input type="date" name="toDate" required />
+        </div>
+        <div class="input-group">
+          <i class="fas fa-comment"></i>
+          <textarea
+            name="reason"
+            rows="4"
+            placeholder="Reason"
+            required
+          ></textarea>
+        </div>
+        <button type="submit"><i class="fas fa-paper-plane"></i> Apply</button>
+        <div id="applyMessage" class="feedback"></div>
+      </form>
+      <a class="button secondary" href="/employee.html">Back to Dashboard</a>
+    </main>
+
+    <script src="/js/auth.js"></script>
+    <script src="/js/apply.js"></script>
+  </body>
+</html>

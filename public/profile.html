@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Leave System - Profile Settings</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Profile Settings</h1>
+      <button id="logoutButton">Logout</button>
+    </header>
+
+    <main class="card admin-card">
+      <form id="profileForm">
+        <div class="form-grid">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" type="text" required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" disabled />
+          </div>
+          <div>
+            <label for="employeeId">Employee ID</label>
+            <input id="employeeId" type="text" disabled />
+          </div>
+          <div>
+            <label for="role">Role</label>
+            <input id="role" type="text" disabled />
+          </div>
+          <div>
+            <label for="password">New Password</label>
+            <input
+              id="password"
+              type="password"
+              placeholder="Leave blank to keep current password"
+            />
+          </div>
+        </div>
+        <div class="actions">
+          <button class="button" type="submit">Save Profile</button>
+          <a class="button secondary" href="/employee.html"
+            >Back to Dashboard</a
+          >
+        </div>
+      </form>
+      <div id="profileMessage" class="feedback"></div>
+    </main>
+
+    <script src="/js/auth.js"></script>
+    <script src="/js/profile.js"></script>
+  </body>
+</html>

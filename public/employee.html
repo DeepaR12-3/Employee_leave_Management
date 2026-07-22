@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Leave System - My Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>My Dashboard</h1>
+      <button id="logoutButton">Logout</button>
+    </header>
+
+    <section class="content card">
+      <div class="summary">
+        <div>
+          <h2 id="pendingCount">0</h2>
+          <p>Pending</p>
+        </div>
+        <div>
+          <h2 id="approvedCount">0</h2>
+          <p>Approved</p>
+        </div>
+        <div>
+          <h2 id="rejectedCount">0</h2>
+          <p>Rejected</p>
+        </div>
+        <div>
+          <h2 id="remainingDays">0</h2>
+          <p>Remaining Days</p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="button" href="/apply.html">Apply Leave</a>
+        <a class="button" href="/history.html">Leave History</a>
+        <a class="button" href="/profile.html">Profile</a>
+      </div>
+
+      <div id="dashboardMessage" class="feedback"></div>
+    </section>
+
+    <script src="/js/auth.js"></script>
+    <script src="/js/employee.js"></script>
+  </body>
+</html>
